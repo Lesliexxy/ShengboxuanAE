@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /deploy-version.txt
+Sitemap: https://www.shengboxuan.com/sitemap.xml
